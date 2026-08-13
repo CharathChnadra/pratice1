@@ -1,3 +1,6 @@
 git init
 winget update Git.Git
 dir /a
+git status
+git config
+git restore --staged <file_name>
