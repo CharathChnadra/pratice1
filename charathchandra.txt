@@ -1,0 +1,4 @@
+name: charath chandra
+Age: 20
+status: single
+family : 5
